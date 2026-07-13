@@ -4,7 +4,7 @@ function GifApp() {
   const [gifs, setGifs] = useState([]);
   const [search, setSearch] = useState("");
 
-  const API_KEY = "5ySGARbJdiIF8ogav4zv0FF6Z9FiGZkk"; 
+  const API_KEY = "5ySGAiGZkk"; 
 
   const fetchGifs = async (query) => {
     try {
